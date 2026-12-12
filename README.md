@@ -6,7 +6,7 @@
 
 ## Roadmap at a glance
 
-![16-week roadmap](roadmap_transparent.png)
+![16-week roadmap](ai_16_week_roadmap.png)
 
 The plan has two stages. **Stage 1 (Weeks 1-8)** builds the fundamentals: transformers, prompting, APIs, RAG, evals and agents, ending in a deployed RAG-plus-agent app. **Stage 2 (Weeks 9-16)** goes deeper: fine-tuning, advanced retrieval, MCP and multi-agent systems, memory, observability, security and deployment, ending in a production-grade capstone.
 
